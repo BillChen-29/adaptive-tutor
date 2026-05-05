@@ -1,0 +1,45 @@
+{
+  "last_session": "2026-05-05",
+  "last_subject": "american-literature",
+  "last_position": {
+    "subject": "american-literature",
+    "kp": "Edgar Allan Poe",
+    "level": "理解"
+  },
+  "subjects": {
+    "american-literature": {
+      "Edgar Allan Poe": {
+        "mastery": 0.65,
+        "last_studied": "2026-05-05",
+        "weak_sections": ["literary theory"],
+        "stability": 4,
+        "last_review": "2026-05-04"
+      },
+      "Nathaniel Hawthorne": {
+        "mastery": 0.45,
+        "last_studied": "2026-05-04",
+        "weak_sections": ["symbolism", "Puritan background"],
+        "stability": 2,
+        "last_review": "2026-05-03"
+      },
+      "超验主义": {
+        "mastery": 0.8,
+        "last_studied": "2026-05-03",
+        "weak_sections": [],
+        "stability": 8,
+        "last_review": "2026-05-02"
+      }
+    },
+    "linguistics": {
+      "音位": {
+        "mastery": 0.35,
+        "last_studied": "2026-05-02",
+        "weak_sections": ["互补分布", "区别特征"],
+        "stability": 1,
+        "last_review": "2026-05-04"
+      }
+    }
+  },
+  "user_pinned": [],
+  "blacklist": []
+}

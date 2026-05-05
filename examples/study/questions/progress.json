@@ -1,0 +1,23 @@
+{
+  "lit-poe-001": {
+    "attempts": 3,
+    "correct": 2,
+    "streak": 1,
+    "last_result": "correct",
+    "last_attempted": "2026-05-05"
+  },
+  "lit-hawthorne-001": {
+    "attempts": 2,
+    "correct": 1,
+    "streak": 0,
+    "last_result": "wrong",
+    "last_attempted": "2026-05-04"
+  },
+  "lng-phono-001": {
+    "attempts": 4,
+    "correct": 2,
+    "streak": 2,
+    "last_result": "correct",
+    "last_attempted": "2026-05-05"
+  }
+}

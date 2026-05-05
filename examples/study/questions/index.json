@@ -1,0 +1,50 @@
+{
+  "lit-poe-001": {
+    "id": "lit-poe-001",
+    "file": "q001.md",
+    "question": "Poe 的短篇小说理论四原则是什么？",
+    "type": "short_answer",
+    "subject": "american-literature",
+    "knowledge_point": "Edgar Allan Poe",
+    "source": "教学生成",
+    "answer": "1. 短篇应追求单一效果（single effect）2. 每个细节都应服务于这个效果 3. 应在第一句话就建立这个效果 4. 篇幅应能在一小时内读完",
+    "refs": ["单一效果", "厄舍府的崩塌"],
+    "attempts": 3,
+    "correct": 2,
+    "streak": 1,
+    "last_result": "correct",
+    "last_attempted": "2026-05-05"
+  },
+  "lit-hawthorne-001": {
+    "id": "lit-hawthorne-001",
+    "file": "q002.md",
+    "question": "《红字》中字母 A 的象征意义经历了怎样的变化？",
+    "type": "essay",
+    "subject": "american-literature",
+    "knowledge_point": "Nathaniel Hawthorne",
+    "source": "教学生成",
+    "answer": "A 最初代表 Adultery（通奸），是耻辱的标记。随着 Hester 的善行，逐渐变为 Able（能干）的象征。最后在某些解读中成为 Angel（天使）的符号。象征意义从惩罚到救赎的转变体现了霍桑对清教主义的批判。",
+    "refs": ["象征手法", "清教徒背景"],
+    "attempts": 2,
+    "correct": 1,
+    "streak": 0,
+    "last_result": "wrong",
+    "last_attempted": "2026-05-04"
+  },
+  "lng-phono-001": {
+    "id": "lng-phono-001",
+    "file": "q003.md",
+    "question": "举例说明音位和音位变体的区别。",
+    "type": "short_answer",
+    "subject": "linguistics",
+    "knowledge_point": "音位",
+    "source": "圣才真题",
+    "answer": "音位是能够区别意义的最小语音单位。例如汉语 /p/ 和 /pʰ/ 是两个不同音位（"八"vs"怕"）。音位变体是同一音位的不同实现，如英语 /p/ 在 pat 中送气，在 span 中不送气，但不区别意义，是同一音位的两个变体。",
+    "refs": ["互补分布", "对比分布"],
+    "attempts": 4,
+    "correct": 2,
+    "streak": 2,
+    "last_result": "correct",
+    "last_attempted": "2026-05-05"
+  }
+}
